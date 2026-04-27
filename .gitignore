@@ -1,0 +1,1 @@
+.env *.pyc __pycache__ data/ models/ .DS_Store
